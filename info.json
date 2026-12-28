@@ -1,0 +1,12 @@
+{
+  "name": "haggis-quantum-storage",
+  "version": "1.1.0",
+  "title": "Haggis Quantum Storage",
+  "author": "InterstellarHaggis",
+  "description": "Store millions of a single item in one building. If storage loses containment, any contents inside will detonate like a nuclear bomb.",
+  "license": "MIT",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.28"
+  ]
+}
